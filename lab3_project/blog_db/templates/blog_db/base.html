@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blog with Database</title>
+    <link rel="stylesheet" href="{% static 'blog_db/style.css' %}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><a href="{% url 'post_list' %}">Django Blog</a></h1>
+        </header>
+        <main>
+            {% block content %}
+            {% endblock %}
+        </main>
+        <footer>
+            <p>&copy; 2023 Django Blog</p>
+        </footer>
+    </div>
+</body>
+</html>
